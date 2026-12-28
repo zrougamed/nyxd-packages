@@ -1,0 +1,100 @@
+Package: nyxd
+Architecture: arm64
+Version: 1.5.1
+Priority: optional
+Section: admin
+Maintainer: Mohamed Zrouga <med@zrouga.email>
+Installed-Size: 17361
+Depends: crun, nftables
+Recommends: uidmap
+Filename: pool/main/n/nyxd/nyxd_1.5.1_arm64.deb
+Size: 7364844
+MD5sum: 68f36c8a2f56bdf88d86c9f7355d9160
+SHA1: 3019c354308ea612198c1b8b9b8760bdb5d4ad4f
+SHA256: 4bceaefe46c24deae9e619d87ad9a8bf03b629063afe74993487d74b1f5acf71
+SHA512: 1e81d7cc1dedcd3187e1c78a4d98882cb87518f1aa5d5478017d7638e2041cbccb77d2dde3b076edb2a03fd9a9e136bbda8df92933ad580537c2070faf7a714b
+Homepage: https://github.com/zrougamed/nyxd
+Description: Minimal OCI container orchestrator: crun plus a small control plane.
+ Runs containers and compose projects, builds images from Dockerfiles,
+ as root or rootless. No Docker, Podman or containerd needed.
+
+Package: nyxd
+Architecture: arm64
+Version: 1.5.2
+Priority: optional
+Section: admin
+Maintainer: Mohamed Zrouga <med@zrouga.email>
+Installed-Size: 17361
+Depends: crun, nftables
+Recommends: uidmap
+Filename: pool/main/n/nyxd/nyxd_1.5.2_arm64.deb
+Size: 7366572
+MD5sum: 25566a267288d5be216f886e8235fb9c
+SHA1: 08e2949b7c6c8da4b1dcb76a99fa6435e6039ece
+SHA256: 4334c32f3a885bf4a5dacda125edebb662f0c6e58067e56eeb3cc14fab1dc38f
+SHA512: e2e89a4b7ed2b6b3fef35eeae51a1a8fa0564f366164737d64a396881501a6d5ff7e232d10c1d4cde24c160da9ead76df59300c5665090b74528683677f2bc13
+Homepage: https://github.com/zrougamed/nyxd
+Description: Minimal OCI container orchestrator: crun plus a small control plane.
+ Runs containers and compose projects, builds images from Dockerfiles,
+ as root or rootless. No Docker, Podman or containerd needed.
+
+Package: nyxd
+Architecture: arm64
+Version: 1.6.0
+Priority: optional
+Section: admin
+Maintainer: Mohamed Zrouga <med@zrouga.email>
+Installed-Size: 17425
+Depends: crun, nftables
+Recommends: uidmap
+Filename: pool/main/n/nyxd/nyxd_1.6.0_arm64.deb
+Size: 7375496
+MD5sum: b9fbea19df9e37bfaafc589d768318a0
+SHA1: 2722fc3b4d2c135a8e586834a69ced4963c20d7f
+SHA256: 85e8663b05624617c5828053a73fff2f8579331bd0fcb532d232231882ae2760
+SHA512: 4b24517ed4a5c7451265e7175de9501e8ef1749c77793195921c21f15252062db9d623cd559794f6e351bc3d6ca81c461dee50b13a54879a3f1251e204ab4938
+Homepage: https://github.com/zrougamed/nyxd
+Description: Minimal OCI container orchestrator: crun plus a small control plane.
+ Runs containers and compose projects, builds images from Dockerfiles,
+ as root or rootless. No Docker, Podman or containerd needed.
+
+Package: nyxd
+Architecture: arm64
+Version: 1.6.1
+Priority: optional
+Section: admin
+Maintainer: Mohamed Zrouga <med@zrouga.email>
+Installed-Size: 17425
+Depends: crun, nftables
+Recommends: uidmap
+Filename: pool/main/n/nyxd/nyxd_1.6.1_arm64.deb
+Size: 7381830
+MD5sum: fd6b75a253ea9698e9fe97bb47640a43
+SHA1: a8924ec8f16879718a56a7fe80291b78b554124d
+SHA256: c28d14a283f8d8650fc9d9b0773ff494285401c24b20c5fc633e30c74f0414cc
+SHA512: 6a1c4698ac4fcd9d9f547a6252a2bb100d4c21e602454fd952d6a22a855e8c10dd1d30454b541b934083703dd2b967020b97e666c5194a48f46a53c8e8bd0037
+Homepage: https://github.com/zrougamed/nyxd
+Description: Minimal OCI container orchestrator: crun plus a small control plane.
+ Runs containers and compose projects, builds images from Dockerfiles,
+ as root or rootless. No Docker, Podman or containerd needed.
+
+Package: nyxd
+Architecture: arm64
+Version: 1.6.2
+Priority: optional
+Section: admin
+Maintainer: Mohamed Zrouga <med@zrouga.email>
+Installed-Size: 17425
+Depends: crun, nftables
+Recommends: uidmap
+Filename: pool/main/n/nyxd/nyxd_1.6.2_arm64.deb
+Size: 7382350
+MD5sum: 9163d1997de05e48f9e0c0c7014c4563
+SHA1: 28234b613dfd829f3e8ade7757bfe81920e31c0c
+SHA256: b7243576d38f5d1895a68567a786dd4d0890fab3a45874647f41f5ad45e653f4
+SHA512: f3bf4377ba57dd1766d441e6e10d4a0a0430c9a1993e0534334dcc773f7e0082210f930545725710469fc42e1834c552bbb03cc486a8f5f17c217b5fe53dc12e
+Homepage: https://github.com/zrougamed/nyxd
+Description: Minimal OCI container orchestrator: crun plus a small control plane.
+ Runs containers and compose projects, builds images from Dockerfiles,
+ as root or rootless. No Docker, Podman or containerd needed.
+
